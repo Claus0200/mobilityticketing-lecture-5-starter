@@ -19,7 +19,7 @@ Evidence [link](https://github.com/Claus0200/mobilityticketing-lecture-6-starter
 Implementation [link](https://github.com/Claus0200/mobilityticketing-lecture-7-starter/tree/main/src/MobilityTicketing.Lecture07)
 Design [link](https://github.com/Claus0200/mobilityticketing-lecture-7-starter/blob/main/docs/design.md)
 
-Evidence [link](https://github.com/Claus0200/mobilityticketing-lecture-7-starter/tree/main/docs)
+Evidence [link](https://github.com/Claus0200/mobilityticketing-lecture-7-starter/blob/main/docs/evidence/lecture07/results.md)
 
 ### Lecture 8 - https://github.com/Claus0200/mobilityticketing-lecture-8-starter
 
