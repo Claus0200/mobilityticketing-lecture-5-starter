@@ -9,7 +9,7 @@ Journey-search document model and queries [link](https://github.com/Claus0200/mo
 
 Evidence [link](https://github.com/Claus0200/mobilityticketing-lecture-5-starter/tree/main/docs)
 
-### Lecture 6
+### Lecture 6 - link(https://github.com/Claus0200/mobilityticketing-lecture-6-starter)
 Lecture 6 repository [link](https://github.com/Claus0200/mobilityticketing-lecture-6-starter)
 
 Redis cache implementation [link](https://github.com/Claus0200/mobilityticketing-lecture-6-starter/tree/main/database/redis/lecture06/CacheLab)
