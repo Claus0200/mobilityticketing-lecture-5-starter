@@ -7,27 +7,27 @@ Lecture 5 repository [link](https://github.com/Claus0200/mobilityticketing-lectu
 
 Journey-search document model and queries [link](https://github.com/Claus0200/mobilityticketing-lecture-5-starter/tree/main/database/mongodb/lecture05)
 
-Evidence [link] https://github.com/Claus0200/mobilityticketing-lecture-5-starter/tree/main/docs
+Evidence [link](https://github.com/Claus0200/mobilityticketing-lecture-5-starter/tree/main/docs)
 
 ### Lecture 6
 Lecture 6 repository [link](https://github.com/Claus0200/mobilityticketing-lecture-6-starter)
 
-Evidence [link] https://github.com/Claus0200/mobilityticketing-lecture-6-starter/tree/main/docs
+Evidence [link](https://github.com/Claus0200/mobilityticketing-lecture-6-starter/tree/main/docs)
 
 ### Lecture 7
 Lecture 7 repository [link](https://github.com/Claus0200/mobilityticketing-lecture-7-starter)
 
-Evidence [link] https://github.com/Claus0200/mobilityticketing-lecture-7-starter/tree/main/docs
+Evidence [link](https://github.com/Claus0200/mobilityticketing-lecture-7-starter/tree/main/docs)
 
 ### Lecture 8
 Lecture 8 repository [link](https://github.com/Claus0200/mobilityticketing-lecture-8-starter)
 
-Evidence [link] https://github.com/Claus0200/mobilityticketing-lecture-8-starter/tree/main/docs
+Evidence [link](https://github.com/Claus0200/mobilityticketing-lecture-8-starter/tree/main/docs)
 
 ### Lecture 9
 Lecture 9 repository [link](https://github.com/Claus0200/mobilityticketing-lecture-9-starter)
 
-Evidence [link] https://github.com/Claus0200/mobilityticketing-lecture-9-starter/tree/main/docs
+Evidence [link](https://github.com/Claus0200/mobilityticketing-lecture-9-starter/tree/main/docs)
 
 
 ## Two decisions worth discussing
